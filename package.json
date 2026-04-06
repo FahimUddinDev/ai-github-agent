@@ -7,7 +7,8 @@
     "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
     "build": "tsc",
     "start": "node dist/server.js",
-    "worker": "ts-node-dev src/workers/issue.worker.ts"
+    "worker": "ts-node-dev src/workers/issue.worker.ts",
+    "start:all": "concurrently \"npm run dev\" \"npm run worker\""
   },
   "keywords": [],
   "author": "",
@@ -19,6 +20,7 @@
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
     "ioredis": "^5.10.1",
+    "simple-git": "^3.33.0",
     "winston": "^3.19.0"
   },
   "devDependencies": {

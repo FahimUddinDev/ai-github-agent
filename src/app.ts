@@ -9,7 +9,7 @@ app.use(express.json());
 app.post("/webhook/github", githubWebhook);
 
 app.get("/", (req, res) => {
-  res.send("AI GitHub Agent Running 🚀");
+  res.send("AI GitHub Agent Running ");
 });
 
 export default app;

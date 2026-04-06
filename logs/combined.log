@@ -17,3 +17,357 @@
 2026-04-05T16:38:14.936Z [info]: Server running on port 5000
 2026-04-05T16:39:52.284Z [info]: Server running on port 5000
 2026-04-05T16:41:22.283Z [info]: Server running on port 5000
+2026-04-05T17:02:55.276Z [info]: Server running on port 5000
+2026-04-05T17:05:05.787Z [info]: Server running on port 5000
+2026-04-05T17:08:55.251Z [info]: Server running on port 5000
+2026-04-05T17:08:57.489Z [info]: Server running on port 5000
+2026-04-05T17:09:42.894Z [info]: Server running on port 5000
+2026-04-05T17:09:58.674Z [info]: Server running on port 5000
+2026-04-05T17:10:19.288Z [info]: Server running on port 5000
+2026-04-05T17:10:51.343Z [info]: Server running on port 5000
+2026-04-05T17:12:17.945Z [info]: Server running on port 5000
+2026-04-05T17:14:08.713Z [info]: Server running on port 5000
+2026-04-05T17:15:38.246Z [info]: Server running on port 5000
+2026-04-05T17:16:15.998Z [info]: Server running on port 5000
+2026-04-05T17:17:34.700Z [info]: Server running on port 5000
+2026-04-05T17:17:38.777Z [info]: Server running on port 5000
+2026-04-05T17:17:50.208Z [info]: Server running on port 5000
+2026-04-05T17:18:02.543Z [info]: 📥 Job added to queue
+2026-04-05T17:18:02.550Z [info]: 🚀 Processing job: 1
+2026-04-05T17:18:02.554Z [info]: 📩 Issue Data: {"title":"asdasdasd","body":null,"repo":"FahimUddinDev/test-ai-agent","issueNumber":13}
+2026-04-05T17:18:02.614Z [info]: ✅ Job completed: 1
+2026-04-05T17:18:16.021Z [info]: Server running on port 5000
+2026-04-05T17:18:45.754Z [info]: 📥 Job added to queue
+2026-04-05T17:18:45.757Z [info]: 🚀 Processing job: 2
+2026-04-05T17:18:45.759Z [info]: 📩 Issue Data: {"title":"asdfsadas","body":null,"repo":"FahimUddinDev/test-ai-agent","issueNumber":14}
+2026-04-05T17:18:45.762Z [info]: ✅ Job completed: 2
+2026-04-05T17:23:49.940Z [info]: 📥 Job added to queue
+2026-04-05T17:23:49.947Z [info]: Processing job: 3
+2026-04-05T17:23:49.950Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T17:23:52.188Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_15
+2026-04-05T17:46:58.965Z [info]: 📥 Job added to queue
+2026-04-05T17:46:59.851Z [info]: Processing job: 4
+2026-04-05T17:46:59.854Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T17:47:04.965Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_16
+2026-04-05T17:47:04.966Z [info]: Parsed Issue: {"type":"task","raw":"issue\nnull"}
+2026-04-05T17:47:04.969Z [info]: Total files: 27
+2026-04-05T17:47:04.970Z [info]: Relevant files: 0
+2026-04-05T17:48:04.372Z [info]: Processing job: 5
+2026-04-05T17:48:04.370Z [info]: 📥 Job added to queue
+2026-04-05T17:48:04.373Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T17:48:05.775Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17
+2026-04-05T17:48:05.776Z [info]: Parsed Issue: {"type":"task","raw":"write \"Ai test\" on readme.md\nnull"}
+2026-04-05T17:48:05.780Z [info]: Total files: 27
+2026-04-05T17:48:05.781Z [info]: Relevant files: 3
+2026-04-05T17:48:05.782Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\config
+2026-04-05T17:48:45.901Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\config
+2026-04-05T17:48:45.902Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\description
+2026-04-05T17:49:13.870Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\description
+2026-04-05T17:49:13.871Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\hooks\fsmonitor-watchman.sample
+2026-04-05T17:54:08.346Z [info]: Processing job: 6
+2026-04-05T17:54:08.366Z [info]: 📥 Job added to queue
+2026-04-05T17:54:08.351Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T17:54:10.638Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_18
+2026-04-05T17:54:10.640Z [info]: Parsed Issue: {"type":"task","raw":"update readme.md \"new task added\"\nnull"}
+2026-04-05T17:54:10.646Z [info]: Total files: 27
+2026-04-05T17:54:10.647Z [info]: Relevant files: 3
+2026-04-05T17:54:10.650Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_18\.git\hooks\post-update.sample
+2026-04-05T17:54:47.183Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_18\.git\hooks\post-update.sample
+2026-04-05T17:54:47.183Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_18\.git\hooks\update.sample
+2026-04-05T17:56:46.246Z [info]: Processing job: 5
+2026-04-05T17:56:46.251Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T17:56:48.083Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17
+2026-04-05T17:56:48.084Z [info]: Parsed Issue: {"type":"task","raw":"write \"Ai test\" on readme.md\nnull"}
+2026-04-05T17:56:48.090Z [info]: Total files: 27
+2026-04-05T17:56:48.090Z [info]: Relevant files: 3
+2026-04-05T17:56:48.120Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\config
+2026-04-05T17:57:23.787Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\config
+2026-04-05T17:57:23.791Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\description
+2026-04-05T17:58:07.514Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\description
+2026-04-05T17:58:07.516Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_17\.git\hooks\fsmonitor-watchman.sample
+2026-04-05T18:06:17.462Z [info]: Processing job: 6
+2026-04-05T18:06:17.464Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T18:06:19.736Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_18
+2026-04-05T18:06:19.737Z [info]: Parsed Issue: {"type":"task","raw":"update readme.md \"new task added\"\nnull"}
+2026-04-05T18:06:19.743Z [info]: Total files: 27
+2026-04-05T18:06:19.745Z [info]: Relevant files: 3
+2026-04-05T18:06:19.747Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_18\.git\hooks\post-update.sample
+2026-04-05T18:14:41.097Z [info]: 📥 Job added to queue
+2026-04-05T18:16:04.437Z [info]: Processing job: 7
+2026-04-05T18:16:04.440Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T18:16:05.913Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19
+2026-04-05T18:16:05.914Z [info]: Parsed Issue: {"type":"task","raw":"readme.md\nkeep only text \"read more\" in readme.md"}
+2026-04-05T18:16:05.918Z [info]: Total files: 27
+2026-04-05T18:16:05.918Z [info]: Relevant files: 27
+2026-04-05T18:16:05.923Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19\.git\config
+2026-04-05T18:16:54.321Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19\.git\config
+2026-04-05T18:16:54.322Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19\.git\description
+2026-04-05T18:17:28.469Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19\.git\description
+2026-04-05T18:17:28.470Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19\.git\HEAD
+2026-04-05T18:17:48.381Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_19\.git\HEAD
+2026-04-05T18:17:48.382Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-05T18:37:28.843Z [info]: Processing job: 8
+2026-04-05T18:37:28.846Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T18:37:30.322Z [info]: 📥 Job added to queue
+2026-04-05T18:37:31.686Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20
+2026-04-05T18:37:31.687Z [info]: Parsed Issue: {"type":"task","raw":"keep only text \"read more\" in readme.md\nkeep only text \"read more\" in readme.md"}
+2026-04-05T18:37:31.691Z [info]: Total files: 27
+2026-04-05T18:37:31.692Z [info]: Relevant files: 27
+2026-04-05T18:37:31.696Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\config
+2026-04-05T18:38:37.329Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\config
+2026-04-05T18:38:37.330Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\description
+2026-04-05T18:39:03.899Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\description
+2026-04-05T18:39:03.900Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\HEAD
+2026-04-05T18:39:38.987Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\HEAD
+2026-04-05T18:39:38.987Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-05T18:39:48.923Z [error]: ❌ Tests failed. Fixing...
+2026-04-05T18:43:18.589Z [info]: 🧪 Running tests (Attempt 2)
+2026-04-05T18:43:23.103Z [error]: ❌ Tests failed. Fixing...
+2026-04-05T18:47:57.576Z [info]: Processing job: 8
+2026-04-05T18:47:57.580Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T18:47:59.448Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20
+2026-04-05T18:47:59.449Z [info]: Parsed Issue: {"type":"task","raw":"keep only text \"read more\" in readme.md\nkeep only text \"read more\" in readme.md"}
+2026-04-05T18:47:59.453Z [info]: Total files: 27
+2026-04-05T18:47:59.454Z [info]: Relevant files: 27
+2026-04-05T18:47:59.457Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_20\.git\config
+2026-04-05T18:50:33.885Z [info]: 📥 Job added to queue
+2026-04-05T18:55:00.472Z [info]: Processing job: 9
+2026-04-05T18:55:00.504Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-05T18:55:02.449Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21
+2026-04-05T18:55:02.450Z [info]: Parsed Issue: {"type":"task","raw":"keep only text \"read more\" in readme.md\nkeep only text \"read more\" in readme.md"}
+2026-04-05T18:55:02.455Z [info]: Total files: 27
+2026-04-05T18:55:02.455Z [info]: Relevant files: 27
+2026-04-05T18:55:02.458Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21\.git\config
+2026-04-05T18:56:52.381Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21\.git\config
+2026-04-05T18:56:52.383Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21\.git\description
+2026-04-05T18:57:22.691Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21\.git\description
+2026-04-05T18:57:22.695Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21\.git\HEAD
+2026-04-05T18:58:01.606Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_21\.git\HEAD
+2026-04-05T18:58:01.607Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-05T18:58:01.608Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T14:52:08.914Z [info]: Server running on port 5000
+2026-04-06T14:59:58.515Z [info]: 📥 Job added to queue
+2026-04-06T14:59:58.521Z [info]: Processing job: 1
+2026-04-06T14:59:58.524Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:00:02.429Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22
+2026-04-06T15:00:02.430Z [info]: Parsed Issue: {"type":"task","raw":"test issue\nnull"}
+2026-04-06T15:00:02.435Z [info]: Total files: 27
+2026-04-06T15:00:02.436Z [info]: Relevant files: 27
+2026-04-06T15:00:02.442Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22\.git\config
+2026-04-06T15:00:39.361Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22\.git\config
+2026-04-06T15:00:39.362Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22\.git\description
+2026-04-06T15:00:53.683Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22\.git\description
+2026-04-06T15:00:53.683Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22\.git\HEAD
+2026-04-06T15:02:01.569Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_22\.git\HEAD
+2026-04-06T15:02:01.570Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:02:01.581Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:09:19.539Z [info]: Processing job: 2
+2026-04-06T15:09:19.542Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:09:19.687Z [info]: 📥 Job added to queue
+2026-04-06T15:09:21.730Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_23
+2026-04-06T15:09:21.731Z [info]: Parsed Issue: {"type":"task","raw":"change only readme.md and give text \"Fahim\"\nnull"}
+2026-04-06T15:09:21.736Z [info]: Total files: 27
+2026-04-06T15:09:21.737Z [info]: Relevant files: 1
+2026-04-06T15:09:21.739Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_23\README.md
+2026-04-06T15:10:15.917Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_23\README.md
+2026-04-06T15:10:15.918Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:10:15.919Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:10:15.919Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:18:53.628Z [info]: Processing job: 3
+2026-04-06T15:18:53.631Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:18:53.625Z [info]: 📥 Job added to queue
+2026-04-06T15:18:55.362Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_25
+2026-04-06T15:18:55.363Z [info]: Parsed Issue: {"type":"task","raw":"clear readme.md\nnull"}
+2026-04-06T15:18:55.367Z [info]: Total files: 27
+2026-04-06T15:18:55.368Z [info]: Relevant files: 0
+2026-04-06T15:18:55.369Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:18:55.369Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:18:55.370Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:18:55.371Z [info]: 🌿 Creating branch...
+2026-04-06T15:18:58.177Z [info]: 📤 Branch pushed!
+2026-04-06T15:18:58.178Z [info]: 🔗 Creating PR...
+2026-04-06T15:23:39.167Z [info]: 📥 Job added to queue
+2026-04-06T15:23:39.172Z [info]: Processing job: 4
+2026-04-06T15:23:39.175Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:23:40.683Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_26
+2026-04-06T15:23:40.684Z [info]: Parsed Issue: {"type":"task","raw":"clean readme.md\nnull"}
+2026-04-06T15:23:40.689Z [info]: Total files: 27
+2026-04-06T15:23:40.689Z [info]: Relevant files: 0
+2026-04-06T15:23:40.691Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:23:40.692Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:23:40.692Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:23:40.693Z [info]: 🌿 Creating branch...
+2026-04-06T15:23:44.134Z [info]: 📤 Branch pushed!
+2026-04-06T15:23:44.135Z [info]: 🔗 Creating PR...
+2026-04-06T15:29:37.739Z [info]: 📥 Job added to queue
+2026-04-06T15:29:37.743Z [info]: Processing job: 5
+2026-04-06T15:29:37.746Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:29:39.163Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_27
+2026-04-06T15:29:39.164Z [info]: Parsed Issue: {"type":"task","raw":"read redme.md\nnull"}
+2026-04-06T15:29:39.168Z [info]: Total files: 27
+2026-04-06T15:29:39.169Z [info]: Relevant files: 1
+2026-04-06T15:29:39.171Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_27\README.md
+2026-04-06T15:29:58.476Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_27\README.md
+2026-04-06T15:29:58.477Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:29:58.478Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:29:58.479Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:29:58.479Z [info]: 🌿 Creating branch...
+2026-04-06T15:30:03.846Z [info]: 📤 Branch pushed!
+2026-04-06T15:30:03.847Z [info]: 🔗 Creating PR...
+2026-04-06T15:33:17.386Z [info]: Processing job: 6
+2026-04-06T15:33:17.377Z [info]: 📥 Job added to queue
+2026-04-06T15:33:17.389Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:33:19.096Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_28
+2026-04-06T15:33:19.097Z [info]: Parsed Issue: {"type":"task","raw":"Remove all things from readme.md\nnull"}
+2026-04-06T15:33:19.101Z [info]: Total files: 27
+2026-04-06T15:33:19.102Z [info]: Relevant files: 0
+2026-04-06T15:33:19.103Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:33:19.104Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:33:19.105Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:33:19.106Z [info]: 🌿 Creating branch...
+2026-04-06T15:33:21.829Z [info]: 📤 Branch pushed!
+2026-04-06T15:33:21.829Z [info]: 🔗 Creating PR...
+2026-04-06T15:33:21.830Z [info]: Creating PR for repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:35:25.554Z [info]: Processing job: 7
+2026-04-06T15:35:25.559Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:35:26.123Z [info]: 📥 Job added to queue
+2026-04-06T15:35:27.427Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_29
+2026-04-06T15:35:27.428Z [info]: Parsed Issue: {"type":"task","raw":"clear readme.md\nnull"}
+2026-04-06T15:35:27.432Z [info]: Total files: 27
+2026-04-06T15:35:27.433Z [info]: Relevant files: 0
+2026-04-06T15:35:27.434Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:35:27.434Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:35:27.435Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:35:27.435Z [info]: 🌿 Creating branch...
+2026-04-06T15:35:30.616Z [info]: 📤 Branch pushed!
+2026-04-06T15:35:30.616Z [info]: 🔗 Creating PR...
+2026-04-06T15:37:49.868Z [info]: Processing job: 8
+2026-04-06T15:37:49.871Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:37:49.867Z [info]: 📥 Job added to queue
+2026-04-06T15:37:51.680Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_31
+2026-04-06T15:37:51.681Z [info]: Parsed Issue: {"type":"task","raw":"clean readme.md\nnull"}
+2026-04-06T15:37:51.685Z [info]: Total files: 27
+2026-04-06T15:37:51.686Z [info]: Relevant files: 0
+2026-04-06T15:37:51.687Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:37:51.687Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:37:51.688Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:37:51.688Z [info]: 🌿 Creating branch...
+2026-04-06T15:37:54.566Z [info]: 📤 Branch pushed!
+2026-04-06T15:37:54.566Z [info]: 🔗 Creating PR...
+2026-04-06T15:37:54.567Z [info]: Creating PR for repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:47:38.157Z [info]: Processing job: 9
+2026-04-06T15:47:38.144Z [info]: 📥 Job added to queue
+2026-04-06T15:47:38.162Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T15:47:40.241Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32
+2026-04-06T15:47:40.243Z [info]: Parsed Issue: {"type":"task","raw":"GIVE me only text \"faysal\" in readme.md\nGIVE me only text \"faysal\" in readme.md"}
+2026-04-06T15:47:40.249Z [info]: Total files: 27
+2026-04-06T15:47:40.250Z [info]: Relevant files: 27
+2026-04-06T15:47:40.255Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32\.git\config
+2026-04-06T15:48:30.616Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32\.git\config
+2026-04-06T15:48:30.617Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32\.git\description
+2026-04-06T15:48:52.791Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32\.git\description
+2026-04-06T15:48:52.792Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32\.git\HEAD
+2026-04-06T15:49:05.434Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_32\.git\HEAD
+2026-04-06T15:49:05.436Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T15:49:05.438Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T15:49:05.439Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T15:49:05.440Z [info]: 🌿 Creating branch...
+2026-04-06T15:49:19.635Z [info]: 📤 Branch pushed!
+2026-04-06T15:49:19.636Z [info]: 🔗 Creating PR...
+2026-04-06T15:49:19.637Z [info]: Creating PR for repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:03:17.671Z [info]: Processing job: 10
+2026-04-06T16:03:17.675Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:03:17.667Z [info]: 📥 Job added to queue
+2026-04-06T16:03:19.242Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33
+2026-04-06T16:03:19.243Z [info]: Parsed Issue: {"type":"task","raw":"GIVE me only text \"faysal\" in readme.md\nGIVE me only text \"faysal\" in readme.md"}
+2026-04-06T16:03:19.248Z [info]: Total files: 27
+2026-04-06T16:03:19.249Z [info]: Relevant files: 27
+2026-04-06T16:03:19.254Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33\.git\config
+2026-04-06T16:03:48.186Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33\.git\config
+2026-04-06T16:03:48.187Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33\.git\description
+2026-04-06T16:04:07.833Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33\.git\description
+2026-04-06T16:04:07.834Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33\.git\HEAD
+2026-04-06T16:04:14.694Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_33\.git\HEAD
+2026-04-06T16:04:14.695Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T16:04:14.696Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T16:04:14.696Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T16:04:14.697Z [info]: 🌿 Creating branch...
+2026-04-06T16:04:19.143Z [info]: 📤 Branch pushed!
+2026-04-06T16:04:19.143Z [info]: 🔗 Creating PR...
+2026-04-06T16:08:01.467Z [info]: 📥 Job added to queue
+2026-04-06T16:11:12.461Z [info]: Processing job: 11
+2026-04-06T16:11:12.464Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:11:13.973Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_34
+2026-04-06T16:11:13.974Z [info]: Parsed Issue: {"type":"task","raw":"only make change on readme.md and write only created\nonly make change on readme.md and write only created"}
+2026-04-06T16:11:13.978Z [info]: Total files: 27
+2026-04-06T16:11:13.978Z [info]: Relevant files: 4
+2026-04-06T16:11:13.981Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_34\.git\config
+2026-04-06T16:12:34.830Z [info]: Processing job: 11
+2026-04-06T16:12:34.833Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:13:19.271Z [info]: Processing job: 12
+2026-04-06T16:13:19.274Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:13:19.266Z [info]: 📥 Job added to queue
+2026-04-06T16:13:20.817Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35
+2026-04-06T16:13:20.818Z [info]: Parsed Issue: {"type":"task","raw":"only make change on readme.md and write only created\nonly make change on readme.md and write only created"}
+2026-04-06T16:13:20.822Z [info]: Total files: 27
+2026-04-06T16:13:20.823Z [info]: Relevant files: 4
+2026-04-06T16:13:20.827Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\config
+2026-04-06T16:15:58.633Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\config
+2026-04-06T16:15:58.635Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\description
+2026-04-06T16:16:16.098Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\description
+2026-04-06T16:16:16.099Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\hooks\fsmonitor-watchman.sample
+2026-04-06T16:18:56.951Z [info]: Processing job: 12
+2026-04-06T16:18:56.955Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:18:58.794Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35
+2026-04-06T16:18:58.795Z [info]: Parsed Issue: {"type":"task","raw":"only make change on readme.md and write only created\nonly make change on readme.md and write only created"}
+2026-04-06T16:18:58.802Z [info]: Total files: 27
+2026-04-06T16:18:58.804Z [info]: Relevant files: 4
+2026-04-06T16:18:58.808Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\config
+2026-04-06T16:20:02.299Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\config
+2026-04-06T16:20:02.300Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_35\.git\description
+2026-04-06T16:22:16.965Z [info]: 📥 Job added to queue
+2026-04-06T16:22:16.970Z [info]: Processing job: 13
+2026-04-06T16:22:16.974Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:22:18.626Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_36
+2026-04-06T16:22:18.627Z [info]: Parsed Issue: {"type":"task","raw":"make change only readme.md\nnull"}
+2026-04-06T16:22:18.631Z [info]: Total files: 27
+2026-04-06T16:22:18.632Z [info]: Relevant files: 0
+2026-04-06T16:22:18.633Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T16:22:18.634Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T16:22:18.634Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T16:22:18.635Z [info]: 🌿 Creating branch...
+2026-04-06T16:22:23.025Z [info]: 📤 Branch pushed!
+2026-04-06T16:22:23.025Z [info]: 🔗 Creating PR...
+2026-04-06T16:28:03.052Z [info]: Processing job: 14
+2026-04-06T16:28:03.047Z [info]: 📥 Job added to queue
+2026-04-06T16:28:03.055Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:28:04.480Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_37
+2026-04-06T16:28:04.480Z [info]: Parsed Issue: {"type":"task","raw":"Make change on readme.md . make it clean\nMake change on readme.md . make it clean "}
+2026-04-06T16:28:04.482Z [info]: Total files: 1
+2026-04-06T16:28:04.482Z [info]: Relevant files: 1
+2026-04-06T16:28:04.484Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_37\README.md
+2026-04-06T16:28:37.815Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_37\README.md
+2026-04-06T16:28:37.816Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T16:28:37.817Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T16:28:37.817Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T16:28:37.817Z [info]: 🌿 Creating branch...
+2026-04-06T16:28:42.093Z [info]: 📤 Branch pushed!
+2026-04-06T16:28:42.094Z [info]: 🔗 Creating PR...
+2026-04-06T16:28:44.211Z [info]: 🚀 PR Created: https://github.com/FahimUddinDev/test-ai-agent/pull/38
+2026-04-06T16:35:34.675Z [info]: Processing job: 15
+2026-04-06T16:35:34.676Z [info]: Cloning repo: FahimUddinDev/test-ai-agent
+2026-04-06T16:35:34.673Z [info]: 📥 Job added to queue
+2026-04-06T16:35:38.541Z [info]: Repo cloned at: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_39
+2026-04-06T16:35:38.541Z [info]: Parsed Issue: {"type":"task","raw":"Make change on readme.md . make it clean\nMake change on readme.md . make it clean"}
+2026-04-06T16:35:38.542Z [info]: Total files: 1
+2026-04-06T16:35:38.543Z [info]: Relevant files: 1
+2026-04-06T16:35:38.544Z [info]: 🛠 Processing file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_39\README.md
+2026-04-06T16:36:42.627Z [info]: ✅ Updated file: H:\Projects\ai-github-agent\repos\FahimUddinDev_test-ai-agent_39\README.md
+2026-04-06T16:36:42.628Z [info]: 🧪 Running tests (Attempt 1)
+2026-04-06T16:36:42.628Z [info]: ⚡ No package.json → Skipping tests
+2026-04-06T16:36:42.629Z [info]: 🚀 Proceeding to PR creation...
+2026-04-06T16:36:42.629Z [info]: 🌿 Creating branch...
+2026-04-06T16:36:48.119Z [info]: 📤 Branch pushed!
+2026-04-06T16:36:48.119Z [info]: 🔗 Creating PR...
+2026-04-06T16:36:49.758Z [info]: 🚀 PR Created: https://github.com/FahimUddinDev/test-ai-agent/pull/40
+2026-04-06T16:43:40.114Z [info]: Server running on port 5000
